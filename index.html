@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Records | Map & Filter</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">STUDENT DIRECTORY</p>
+        <h1>Student <span>records.</span></h1>
+        <p class="subtitle">Browse student details and quickly find someone by name.</p>
+      </div>
+      <div class="header-badge">✦ CLASS DIRECTORY</div>
+    </header>
+
+    <section class="toolbar" aria-label="Student search">
+      <label for="searchInput">Search students</label>
+      <div class="search-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Type a student's name..." autocomplete="off">
+        <button id="clearSearch" type="button" aria-label="Clear search">×</button>
+      </div>
+      <p id="resultCount" class="result-count" aria-live="polite"></p>
+    </section>
+
+    <section id="studentGrid" class="student-grid" aria-live="polite"></section>
+    <p id="emptyMessage" class="empty-message" hidden>No students found. Try another name.</p>
+    <footer>Student Directory <span>•</span> Built with HTML, CSS & JavaScript</footer>
+  </main>
+</body>
+</html>
